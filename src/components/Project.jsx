@@ -17,12 +17,10 @@ const Projects = () => {
 
         <div className="project-card">
           <div className="project-content">
-            <h3>Online Examination System</h3>
+            <h3>Blog Project</h3>
 
             <p>
-              Full-stack application for creating,
-              managing, and conducting online exams
-              with automated result generation.
+              Full-stack application for creating Blogs with Login & signup authantication.
             </p>
 
             <div className="tech-stack">
@@ -33,31 +31,29 @@ const Projects = () => {
             </div>
 
             <div className="project-buttons">
-              <a href="/">Live Demo</a>
-              <a href="/">GitHub</a>
+              <a href="https://kasper-blog-website-04-06-2026.onrender.com/">Live Demo</a>
+              <a href="https://github.com/Nikhilydv390/Kasper-Blog-Website-04-06-2026">GitHub</a>
             </div>
           </div>
         </div>
 
         <div className="project-card">
           <div className="project-content">
-            <h3>Leave Management System</h3>
+            <h3>Apki khidmat - NGO website</h3>
 
             <p>
-              Employee leave tracking system with
-              approval workflows, authentication,
-              and reporting dashboard.
+              NGO Donation Landing Page to view all the details.
             </p>
 
             <div className="tech-stack">
               <span>React</span>
-              <span>Node.js</span>
-              <span>MongoDB</span>
+              <span>Pure CSS</span>
+              <span>JavaScript</span>
             </div>
 
             <div className="project-buttons">
-              <a href="/">Live Demo</a>
-              <a href="/">GitHub</a>
+              <a href="https://apki-khidmat-03-06-2026.vercel.app/">Live Demo</a>
+              <a href="https://github.com/Nikhilydv390/apki-khidmat-03-06-2026">GitHub</a>
             </div>
           </div>
         </div>
