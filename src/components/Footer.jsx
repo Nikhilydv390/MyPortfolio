@@ -55,7 +55,7 @@ function Footer() {
 
           <p>Available for internships and opportunities.</p>
 
-          <a href="mailto:yourmail@gmail.com" className="email-btn">
+          <a href="mailto:ny809253@gmail.com" className="email-btn">
             Say Hello
           </a>
         </div>

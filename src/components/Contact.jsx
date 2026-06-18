@@ -21,7 +21,7 @@ function Contact() {
         <div className="contact-card">
           <FaPhone className="contact-icon" />
           <h3>Phone</h3>
-          <p>+91 XXXXX XXXXX</p>
+          <p>+91 9304497787</p>
         </div>
 
         <div className="contact-card">

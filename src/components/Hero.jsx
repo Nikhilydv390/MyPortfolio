@@ -1,5 +1,5 @@
 import "../styles/Hero.css";
-// import profile from "../assets/profile.jpg";
+import Profile from "../assets/portfolio.jpeg";
 import resume from "../assets/resume.pdf";
 
 function Hero() {
@@ -39,7 +39,9 @@ function Hero() {
       </div>
 
       <div className="hero-image">
-        <div className="image-circle">NY</div>
+        <div className="image-circle">
+          <img src={Profile} style={{width:'100%', objectFit:'contain'}} />
+        </div>
       </div>
     </section>
   );
